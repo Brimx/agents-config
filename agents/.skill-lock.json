@@ -1,192 +1,201 @@
 {
-  "version": 3,
+  "dismissed": {},
   "skills": {
+    "accessibility": {
+      "commit": "afa8da942115f2961fdbfa80807ea0b232ff6c00",
+      "installedAt": "2026-11-24T22:02:09.594Z",
+      "skillFolderHash": "90b7b38a892c625d19408df411e46cca7ff3819d",
+      "skillPath": "skills/accessibility/SKILL.md",
+      "source": "addyosmani/web-quality-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/web-quality-skills.git",
+      "updatedAt": "2026-12-02T20:14:28.817Z"
+    },
+    "code-review": {
+      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+      "installedAt": "2026-10-22T05:47:49.937Z",
+      "pluginName": "mattpocock-skills",
+      "skillFolderHash": "a8ef561571acbb611de8ff19ba6da75b197c63a8",
+      "skillPath": "skills/engineering/code-review/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-12-02T20:14:47.652Z"
+    },
+    "diagnosing-bugs": {
+      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+      "installedAt": "2026-10-22T05:47:51.718Z",
+      "pluginName": "mattpocock-skills",
+      "skillFolderHash": "5fdd6cc53385395441910b026c72d71768e993d4",
+      "skillPath": "skills/engineering/diagnosing-bugs/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-12-02T20:14:51.795Z"
+    },
     "find-skills": {
+      "commit": "e097e34892e30a76539f93a228a84a321321c2f7",
+      "installedAt": "2026-10-22T05:47:31.191Z",
+      "skillFolderHash": "76a98a285cb0434f3d39e1a873823556330e398b",
+      "skillPath": "skills/find-skills/SKILL.md",
       "source": "vercel-labs/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/vercel-labs/skills.git",
-      "skillPath": "skills/find-skills/SKILL.md",
-      "skillFolderHash": "76a98a285cb0434f3d39e1a873823556330e398b",
-      "installedAt": "2026-10-22T05:47:31.191Z",
-      "updatedAt": "2026-10-22T05:47:31.191Z"
-    },
-    "ponytail": {
-      "source": "DietrichGebert/ponytail",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/DietrichGebert/ponytail.git",
-      "skillPath": "skills/ponytail/SKILL.md",
-      "skillFolderHash": "e8d3fa76e7ff9223a784dbd4bcfc9ff46b3fa55d",
-      "installedAt": "2026-10-22T05:47:45.745Z",
-      "updatedAt": "2026-10-22T05:47:45.745Z"
+      "updatedAt": "2026-12-02T20:15:27.090Z"
     },
     "frontend-design": {
+      "commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
+      "installedAt": "2026-10-22T05:47:47.942Z",
+      "pluginName": "example-skills",
+      "skillFolderHash": "d79e2a5bb4df4a386c2adcdd9ab8709bba28c3f6",
+      "skillPath": "skills/frontend-design/SKILL.md",
       "source": "anthropics/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/anthropics/skills.git",
-      "skillPath": "skills/frontend-design/SKILL.md",
-      "skillFolderHash": "d79e2a5bb4df4a386c2adcdd9ab8709bba28c3f6",
-      "pluginName": "example-skills",
-      "installedAt": "2026-10-22T05:47:47.942Z",
-      "updatedAt": "2026-10-22T05:47:47.942Z"
-    },
-    "code-review": {
-      "source": "mattpocock/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "skillPath": "skills/engineering/code-review/SKILL.md",
-      "skillFolderHash": "fee7bb5fdddc069d58cbea09b2c36b5a859eac05",
-      "pluginName": "mattpocock-skills",
-      "installedAt": "2026-10-22T05:47:49.937Z",
-      "updatedAt": "2026-10-22T05:47:49.937Z"
-    },
-    "diagnosing-bugs": {
-      "source": "mattpocock/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "skillPath": "skills/engineering/diagnosing-bugs/SKILL.md",
-      "skillFolderHash": "5fdd6cc53385395441910b026c72d71768e993d4",
-      "pluginName": "mattpocock-skills",
-      "installedAt": "2026-10-22T05:47:51.718Z",
-      "updatedAt": "2026-10-22T05:47:51.718Z"
+      "updatedAt": "2026-12-02T20:14:35.564Z"
     },
     "grill-me": {
-      "source": "mattpocock/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "skillPath": "skills/productivity/grill-me/SKILL.md",
-      "skillFolderHash": "3df14e2d3a89459bf300614be9247e3ce74798f8",
-      "pluginName": "mattpocock-skills",
+      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
       "installedAt": "2026-10-22T05:47:53.474Z",
-      "updatedAt": "2026-10-22T05:47:53.474Z"
-    },
-    "writing-for-agents": {
+      "pluginName": "mattpocock-skills",
+      "skillFolderHash": "3df14e2d3a89459bf300614be9247e3ce74798f8",
+      "skillPath": "skills/productivity/grill-me/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "skillPath": "skills/productivity/writing-for-agents/SKILL.md",
-      "skillFolderHash": "ad2925850efb8973a72d2e666f7a975f9a2d4a9b",
-      "pluginName": "mattpocock-skills",
-      "installedAt": "2026-10-22T05:47:55.225Z",
-      "updatedAt": "2026-10-22T05:47:55.225Z"
-    },
-    "transitions-dev": {
-      "source": "Jakubantalik/transitions.dev",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/Jakubantalik/transitions.dev.git",
-      "skillPath": "skills/transitions-dev/SKILL.md",
-      "skillFolderHash": "f3ed7bd315e817e02e1a101e054b0848b5c5a808",
-      "installedAt": "2026-11-02T18:40:10.970Z",
-      "updatedAt": "2026-11-02T18:40:10.970Z"
-    },
-    "transitions-polish": {
-      "source": "Jakubantalik/transitions.dev",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/Jakubantalik/transitions.dev.git",
-      "skillPath": "skills/transitions-polish/SKILL.md",
-      "skillFolderHash": "25c1adb387f6cd2d9d5052b9b0b20f1183ef2c25",
-      "installedAt": "2026-11-02T18:40:10.973Z",
-      "updatedAt": "2026-11-02T18:40:10.973Z"
+      "updatedAt": "2026-12-02T20:14:54.580Z"
     },
     "impeccable": {
+      "commit": "4832897cc8393c2000e5f0c6d92b85bb1cd7940a",
+      "installedAt": "2026-11-24T22:01:33.346Z",
+      "skillFolderHash": "21080d87ae5bf504d4f66a9a35765767bf305874",
+      "skillPath": ".agents/skills/impeccable/SKILL.md",
       "source": "pbakaus/impeccable",
       "sourceType": "github",
       "sourceUrl": "https://github.com/pbakaus/impeccable.git",
-      "commit": "b49177d32788f2dc585c42831d845dacf1ebed2c",
-      "skillPath": ".agents/skills/impeccable/SKILL.md",
-      "skillFolderHash": "c4298d9d001a41c9c2a3797fddee509bc4dd7ba0",
-      "installedAt": "2026-11-24T22:01:33.346Z",
-      "updatedAt": "2026-11-24T22:01:33.346Z"
+      "updatedAt": "2026-12-02T20:15:11.729Z"
     },
     "make-interfaces-feel-better": {
+      "commit": "7e2fab591128e6d41fa03e04f4a4926136c0b3cf",
+      "installedAt": "2026-11-24T22:01:35.353Z",
+      "skillFolderHash": "e880ad90e8a0a8384f5cfae2cdd6a854e2de5d89",
+      "skillPath": "skills/make-interfaces-feel-better/SKILL.md",
       "source": "jakubkrehel/make-interfaces-feel-better",
       "sourceType": "github",
       "sourceUrl": "https://github.com/jakubkrehel/make-interfaces-feel-better.git",
-      "commit": "6d9f2f1df10e8ce2ae1708598a73b0506fb98794",
-      "skillPath": "skills/make-interfaces-feel-better/SKILL.md",
-      "skillFolderHash": "e880ad90e8a0a8384f5cfae2cdd6a854e2de5d89",
-      "installedAt": "2026-11-24T22:01:35.353Z",
-      "updatedAt": "2026-11-24T22:01:35.353Z"
-    },
-    "web-design-guidelines": {
-      "source": "vercel-labs/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/vercel-labs/agent-skills.git",
-      "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
-      "skillPath": "skills/web-design-guidelines/SKILL.md",
-      "skillFolderHash": "8ff770c9b25b9fdb5a97503fc98d86b723813031",
-      "installedAt": "2026-11-24T22:02:07.272Z",
-      "updatedAt": "2026-11-24T22:02:07.272Z"
-    },
-    "accessibility": {
-      "source": "addyosmani/web-quality-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/addyosmani/web-quality-skills.git",
-      "commit": "afa8da942115f2961fdbfa80807ea0b232ff6c00",
-      "skillPath": "skills/accessibility/SKILL.md",
-      "skillFolderHash": "90b7b38a892c625d19408df411e46cca7ff3819d",
-      "installedAt": "2026-11-24T22:02:09.594Z",
-      "updatedAt": "2026-11-24T22:02:09.594Z"
+      "updatedAt": "2026-12-02T20:14:42.703Z"
     },
     "performance": {
+      "commit": "afa8da942115f2961fdbfa80807ea0b232ff6c00",
+      "installedAt": "2026-11-24T22:02:11.789Z",
+      "skillFolderHash": "69232372c8ae1d7f927267073560cbc762251662",
+      "skillPath": "skills/performance/SKILL.md",
       "source": "addyosmani/web-quality-skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/addyosmani/web-quality-skills.git",
-      "commit": "afa8da942115f2961fdbfa80807ea0b232ff6c00",
-      "skillPath": "skills/performance/SKILL.md",
-      "skillFolderHash": "69232372c8ae1d7f927267073560cbc762251662",
-      "installedAt": "2026-11-24T22:02:11.789Z",
-      "updatedAt": "2026-11-24T22:02:11.789Z"
+      "updatedAt": "2026-12-02T20:14:31.567Z"
     },
-    "ub-mode": {
-      "source": "unclebob/ub-mode",
+    "ponytail": {
+      "commit": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
+      "installedAt": "2026-10-22T05:47:45.745Z",
+      "skillFolderHash": "e8d3fa76e7ff9223a784dbd4bcfc9ff46b3fa55d",
+      "skillPath": "skills/ponytail/SKILL.md",
+      "source": "DietrichGebert/ponytail",
       "sourceType": "github",
-      "sourceUrl": "https://github.com/unclebob/ub-mode.git",
-      "commit": "3da62bf3fcfd2034de41f30d920d2739e566171f",
-      "skillPath": "SKILL.md",
-      "skillFolderHash": "3da62bf3fcfd2034de41f30d920d2739e566171f",
-      "installedAt": "2026-11-25T00:03:13.127Z",
-      "updatedAt": "2026-11-25T00:03:13.127Z"
-    },
-    "security-and-hardening": {
-      "source": "addyosmani/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
-      "commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
-      "skillPath": "skills/security-and-hardening/SKILL.md",
-      "skillFolderHash": "9aa16796040a4553100b41a130e1b55e31f1d1ef",
-      "installedAt": "2026-11-25T00:49:29.331Z",
-      "updatedAt": "2026-11-25T00:49:29.331Z"
-    },
-    "security-best-practices": {
-      "source": "openai/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/openai/skills.git",
-      "commit": "49f948faa9258a0c61caceaf225e179651397431",
-      "skillPath": "skills/.curated/security-best-practices/SKILL.md",
-      "skillFolderHash": "349d45885fd3e432e7d0e5c6e21a2a712db158ef",
-      "installedAt": "2026-11-25T00:49:34.217Z",
-      "updatedAt": "2026-11-25T00:49:34.217Z"
+      "sourceUrl": "https://github.com/DietrichGebert/ponytail.git",
+      "updatedAt": "2026-12-02T20:14:00.451Z"
     },
     "remotion-best-practices": {
+      "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
+      "installedAt": "2026-11-29T03:23:36.667Z",
+      "skillFolderHash": "1b28c48c02369815d9d8f66de7f4fd2c964ce709",
+      "skillPath": "skills/remotion-best-practices/SKILL.md",
       "source": "remotion-dev/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/remotion-dev/skills.git",
-      "commit": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9",
-      "skillPath": "skills/remotion-best-practices/SKILL.md",
-      "skillFolderHash": "769fbbcce0d6ec89de602ca8da0c90fcec58bd67",
-      "installedAt": "2026-11-29T03:23:36.667Z",
-      "updatedAt": "2026-11-29T03:23:36.667Z"
+      "updatedAt": "2026-12-02T20:15:15.383Z"
+    },
+    "security-and-hardening": {
+      "commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+      "installedAt": "2026-11-25T00:49:29.331Z",
+      "skillFolderHash": "9aa16796040a4553100b41a130e1b55e31f1d1ef",
+      "skillPath": "skills/security-and-hardening/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/addyosmani/agent-skills.git",
+      "updatedAt": "2026-12-02T20:14:25.858Z"
+    },
+    "security-best-practices": {
+      "commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "installedAt": "2026-11-25T00:49:34.217Z",
+      "skillFolderHash": "349d45885fd3e432e7d0e5c6e21a2a712db158ef",
+      "skillPath": "skills/.curated/security-best-practices/SKILL.md",
+      "source": "openai/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/openai/skills.git",
+      "updatedAt": "2026-12-02T20:15:05.538Z"
+    },
+    "transitions-dev": {
+      "commit": "fd4d62bf85fbea38ca2abc024f009648671ef9ce",
+      "installedAt": "2026-11-02T18:40:10.970Z",
+      "skillFolderHash": "d3cf88ef571135c9ecb659d2051cb579995f3aae",
+      "skillPath": "skills/transitions-dev/SKILL.md",
+      "source": "Jakubantalik/transitions.dev",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Jakubantalik/transitions.dev.git",
+      "updatedAt": "2026-12-02T20:14:06.323Z"
+    },
+    "transitions-polish": {
+      "commit": "fd4d62bf85fbea38ca2abc024f009648671ef9ce",
+      "installedAt": "2026-11-02T18:40:10.973Z",
+      "skillFolderHash": "25c1adb387f6cd2d9d5052b9b0b20f1183ef2c25",
+      "skillPath": "skills/transitions-polish/SKILL.md",
+      "source": "Jakubantalik/transitions.dev",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Jakubantalik/transitions.dev.git",
+      "updatedAt": "2026-12-02T20:14:19.092Z"
+    },
+    "ub-mode": {
+      "commit": "3da62bf3fcfd2034de41f30d920d2739e566171f",
+      "installedAt": "2026-11-25T00:03:13.127Z",
+      "skillFolderHash": "3da62bf3fcfd2034de41f30d920d2739e566171f",
+      "skillPath": "SKILL.md",
+      "source": "unclebob/ub-mode",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/unclebob/ub-mode.git",
+      "updatedAt": "2026-12-02T20:15:19.393Z"
+    },
+    "web-design-guidelines": {
+      "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+      "installedAt": "2026-11-24T22:02:07.272Z",
+      "skillFolderHash": "8ff770c9b25b9fdb5a97503fc98d86b723813031",
+      "skillPath": "skills/web-design-guidelines/SKILL.md",
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/agent-skills.git",
+      "updatedAt": "2026-12-02T20:15:23.247Z"
+    },
+    "writing-for-agents": {
+      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+      "installedAt": "2026-10-22T05:47:55.225Z",
+      "pluginName": "mattpocock-skills",
+      "skillFolderHash": "ad2925850efb8973a72d2e666f7a975f9a2d4a9b",
+      "skillPath": "skills/productivity/writing-for-agents/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-12-02T20:14:59.319Z"
     },
     "youtube-thumbnail": {
+      "commit": "10ca79c0ec0be0f7654d19cd4f0c86b6fa6ed23b",
+      "installedAt": "2026-11-30T00:39:20.005Z",
+      "skillFolderHash": "825b4730702ee7c3ec6ba31a0f01530893393c4b",
+      "skillPath": "skills/youtube-thumbnail/SKILL.md",
       "source": "charlie947/social-media-skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/charlie947/social-media-skills.git",
-      "commit": "10ca79c0ec0be0f7654d19cd4f0c86b6fa6ed23b",
-      "skillPath": "skills/youtube-thumbnail/SKILL.md",
-      "skillFolderHash": "825b4730702ee7c3ec6ba31a0f01530893393c4b",
-      "installedAt": "2026-11-30T00:39:20.005Z",
-      "updatedAt": "2026-11-30T00:39:20.005Z"
+      "updatedAt": "2026-12-02T20:14:39.873Z"
     }
   },
-  "dismissed": {}
+  "version": 3
 }
