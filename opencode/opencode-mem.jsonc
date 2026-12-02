@@ -1,0 +1,10 @@
+{
+  "storagePath": "~/.opencode-mem/data",
+  "userEmailOverride": "",
+  "userNameOverride": "",
+  "embeddingModel": "Xenova/nomic-embed-text-v1",
+  "autoCaptureEnabled": false,
+  "webServerEnabled": true,
+  "webServerPort": 4747,
+  "webServerHost": "127.0.0.1"
+}

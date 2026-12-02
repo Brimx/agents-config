@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "firecrawl": {
+      "type": "http",
+      "url": "https://mcp.firecrawl.dev/v2/mcp-oauth"
+    },
+    "context7": {
+      "type": "http",
+      "url": "https://mcp.context7.com/mcp"
+    },
+    "hypruse": {
+      "type": "stdio",
+      "command": "/home/santi/.local/bin/hypruse",
+      "args": []
+    }
+  }
+}
