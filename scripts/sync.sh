@@ -25,6 +25,9 @@ RSYNC_EXCLUDES=(
 
 mkdir -p "$REPO/agents" "$REPO/skills" "$REPO/opencode"
 cp -L "$AGENTS/AGENTS.md" "$AGENTS/AGENTS.local.md" "$AGENTS/mcp.json" "$AGENTS/.skill-lock.json" "$REPO/agents/"
+# AGENTS.md de proyecto (local e ignorado en su propio repo): se versiona aquí.
+mkdir -p "$REPO/agents/melomaniac"
+cp "$HOME/Proyectos/Melomaniac/AGENTS.md" "$REPO/agents/melomaniac/AGENTS.md"
 # Las skills de terceros (con origen en .skill-lock.json) no se versionan: se instalan con SKILLS.md.
 # graphify no está en el lock (se instala vía uv/PyPI, no npx skills), así que se excluye a mano.
 THIRD_PARTY=$(python3 -c 'import json,sys; print("\n".join(json.load(open(sys.argv[1]))["skills"].keys()))' "$AGENTS/.skill-lock.json")

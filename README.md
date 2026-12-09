@@ -4,7 +4,7 @@ Configuración versionada de los agentes (skills, instrucciones, MCPs) para que 
 
 ## Estructura
 
-- `agents/`: `AGENTS.md` (global), `AGENTS.local.md` (modelos locales), `mcp.json`, `.skill-lock.json` (origen de cada skill).
+- `agents/`: `AGENTS.md` (global), `AGENTS.local.md` (modelos locales), `mcp.json`, `.skill-lock.json` (origen de cada skill), `melomaniac/AGENTS.md` (AGENTS de proyecto, local e ignorado en su repo).
 - `skills/`: skills de `~/.agents/skills/`. Algunas vienen de repos externos (ver `.skill-lock.json`); otras son personalizaciones propias.
 - `opencode/`: configuración de OpenCode. Las API keys NO están aquí: `opencode.json` solo referencia variables de entorno (`{env:...}`).
 
