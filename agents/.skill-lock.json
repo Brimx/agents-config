@@ -135,6 +135,16 @@
       "sourceUrl": "https://github.com/openai/skills.git",
       "updatedAt": "2026-12-02T20:15:05.538Z"
     },
+    "tech-resume": {
+      "commit": "2aa97f88927d0ff32cb2f4605267f0c6942b08b6",
+      "installedAt": "2026-12-06T16:46:12.663Z",
+      "skillFolderHash": "2aa97f88927d0ff32cb2f4605267f0c6942b08b6",
+      "skillPath": "SKILL.md",
+      "source": "mzupan/tech-resume",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mzupan/tech-resume.git",
+      "updatedAt": "2026-12-06T16:46:12.663Z"
+    },
     "transitions-dev": {
       "commit": "fd4d62bf85fbea38ca2abc024f009648671ef9ce",
       "installedAt": "2026-11-02T18:40:10.970Z",

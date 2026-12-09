@@ -11,7 +11,7 @@
     "single": false
   },
   "session": {
-    "sidebar": "auto",
+    "sidebar": "hide",
     "scrollbar": true,
     "thinking": "hide",
     "new_location": "inherit",

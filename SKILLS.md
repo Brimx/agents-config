@@ -27,6 +27,8 @@ Para que aparezca en otro agente, repite `-a <agente>` (por ejemplo `-a claude-c
 | `writing-for-agents` | `mattpocock/skills` | `npx skills add mattpocock/skills -s writing-for-agents -g -a opencode -y` |
 | `security-best-practices` | `openai/skills` | `npx skills add openai/skills -s security-best-practices -g -a opencode -y` |
 | `impeccable` | `pbakaus/impeccable` | `npx skills add pbakaus/impeccable -s impeccable -g -a opencode -y` |
+| `tech-resume` | `mzupan/tech-resume` | `npx skills add mzupan/tech-resume -s tech-resume -g -a opencode -y` |
+| `graphify` | `Graphify-Labs/graphify` | `uv tool install graphifyy && graphify opencode install` (no está en `.skill-lock.json`; excluida a mano en `scripts/sync.sh`) |
 | `remotion-best-practices` | `remotion-dev/skills` | `npx skills add remotion-dev/skills -s remotion-best-practices -g -a opencode -y` |
 | `ub-mode` | `unclebob/ub-mode` | `npx skills add unclebob/ub-mode -s ub-mode -g -a opencode -y` |
 | `web-design-guidelines` | `vercel-labs/agent-skills` | `npx skills add vercel-labs/agent-skills -s web-design-guidelines -g -a opencode -y` |
@@ -40,5 +42,6 @@ Algunas skills necesitan herramientas fuera de la skill:
 - `accessibility`: `npm install -g @axe-core/cli` y `npx lighthouse`.
 - `design-references`: Python + Playwright. `python -m venv .venv && .venv/bin/pip install -r requirements.txt && .venv/bin/playwright install chromium` (el `requirements.txt` está en la skill, el `.venv` no se versiona).
 - `frontend-slides`: `pip install python-pptx` para convertir PPTX; Node + Vercel CLI (`npx vercel`) para desplegar.
+- `graphify`: CLI `graphifyy` vía uv (`uv tool install graphifyy`); el comando es `graphify`.
 
 Skills propias (sin origen externo) están en `skills/` de este repo.

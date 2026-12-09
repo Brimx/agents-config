@@ -10,7 +10,7 @@ REPO="$(cd "$(dirname "$0")/.." && pwd)"
 SKILLS="$HOME/.agents/skills"
 
 new=()
-THIRD_PARTY="$(python3 -c 'import json,sys; print(" ".join(json.load(open(sys.argv[1]))["skills"].keys()))' "$REPO/agents/.skill-lock.json")"
+THIRD_PARTY="$(python3 -c 'import json,sys; print(" ".join(json.load(open(sys.argv[1]))["skills"].keys()))' "$REPO/agents/.skill-lock.json") graphify"
 for dir in "$SKILLS"/*/; do
   name="$(basename "$dir")"
   if [[ " $THIRD_PARTY " == *" $name "* ]]; then continue; fi

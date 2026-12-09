@@ -26,9 +26,12 @@ RSYNC_EXCLUDES=(
 mkdir -p "$REPO/agents" "$REPO/skills" "$REPO/opencode"
 cp -L "$AGENTS/AGENTS.md" "$AGENTS/AGENTS.local.md" "$AGENTS/mcp.json" "$AGENTS/.skill-lock.json" "$REPO/agents/"
 # Las skills de terceros (con origen en .skill-lock.json) no se versionan: se instalan con SKILLS.md.
+# graphify no está en el lock (se instala vía uv/PyPI, no npx skills), así que se excluye a mano.
 THIRD_PARTY=$(python3 -c 'import json,sys; print("\n".join(json.load(open(sys.argv[1]))["skills"].keys()))' "$AGENTS/.skill-lock.json")
+THIRD_PARTY_EXTRA=(graphify)
 THIRD_EXCLUDES=()
 while IFS= read -r s; do [[ -n "$s" ]] && THIRD_EXCLUDES+=(--exclude "/$s/"); done <<< "$THIRD_PARTY"
+for s in "${THIRD_PARTY_EXTRA[@]}"; do THIRD_EXCLUDES+=(--exclude "/$s/"); done
 rsync -aL --delete "${RSYNC_EXCLUDES[@]}" "${THIRD_EXCLUDES[@]}" "$AGENTS/skills/" "$REPO/skills/"
 cp "$OPENCODE/opencode.json" "$OPENCODE/cli.json" "$OPENCODE/opencode-mem.jsonc" "$OPENCODE/package.json" "$REPO/opencode/"
 rsync -a --delete "$OPENCODE/agents/" "$REPO/opencode/agents/"
