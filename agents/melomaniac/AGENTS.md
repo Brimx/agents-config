@@ -84,6 +84,13 @@ python -m compileall -q app.py core engine services ui scripts  # verificación 
 - No hay `pytest`/`ruff`/`mypy`; las pruebas unitarias corren con `python -m unittest discover -s tests -t .`. La UI se valida manualmente (modos Lista/Doble/Preview, diálogos Organizar/Dividir, rail flotante responsive, diálogo de exportación).
 - CI/CD en `.github/workflows/build-binaries.yml` compila y adjunta automáticamente los binarios standalone ante tags `v*`.
 
+### Verificar nombres al escribir código nuevo (obligatorio)
+
+`compileall` no detecta nombres sin definir, y un import que falta dentro de una rama de la UI solo falla al dibujarla (5.12.0: `app_icon_button` al crear un tema). Antes de dar por verificado un cambio en `.py`:
+
+- `pyflakes` sobre los archivos tocados, sin `undefined name` ni imports sin usar nuevos. No es dependencia del proyecto: instálalo en una carpeta temporal fuera del repo (`pip install --target <tmp> pyflakes`, luego `PYTHONPATH=<tmp> python -m pyflakes <archivos>`). Los `undefined name` de `services/linux_tray.py` y `services/mpris_service.py` son firmas D-Bus y están bien.
+- Cada `from X import a` y `módulo.atributo` nuevo existe en el módulo de origen (funciones, métodos, variables, constantes y tokens), y cada clave nueva de `t()`/`tn()` está en `resources/i18n/es.json` y `en.json`.
+
 ## Releases y empaquetado standalone (Obligatorio en cada versión)
 
 - **Versionado por bloques:** SemVer en releases estables (`4.8.0`, `4.9.0`, `4.10.0`, `4.11.0`...). Sin subversiones ni parches: los commits y fases dentro de un bloque son pasos normales del mismo plan y no generan release. Cada bloque del roadmap cierra con **una** versión menor; `APP_VERSION` y `CHANGELOG.md` se actualizan solo al cerrarlo.
