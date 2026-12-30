@@ -28,7 +28,7 @@ Para que aparezca en otro agente, repite `-a <agente>` (por ejemplo `-a claude-c
 | `security-best-practices` | `openai/skills` | `npx skills add openai/skills -s security-best-practices -g -a opencode -y` |
 | `impeccable` | `pbakaus/impeccable` | `npx skills add pbakaus/impeccable -s impeccable -g -a opencode -y` |
 | `tech-resume` | `mzupan/tech-resume` | `npx skills add mzupan/tech-resume -s tech-resume -g -a opencode -y` |
-| `graphify` | `Graphify-Labs/graphify` | `uv tool install graphifyy && graphify opencode install` (no está en `.skill-lock.json`; excluida a mano en `scripts/sync.sh`) |
+| `graphify` | `Graphify-Labs/graphify` | `pip install graphifyy && graphify install --platform agents` (o `uv tool install graphifyy`; no está en `.skill-lock.json`, excluida a mano en `scripts/sync.sh`) |
 | `remotion-best-practices` | `remotion-dev/skills` | `npx skills add remotion-dev/skills -s remotion-best-practices -g -a opencode -y` |
 | `ub-mode` | `unclebob/ub-mode` | `npx skills add unclebob/ub-mode -s ub-mode -g -a opencode -y` |
 | `web-design-guidelines` | `vercel-labs/agent-skills` | `npx skills add vercel-labs/agent-skills -s web-design-guidelines -g -a opencode -y` |

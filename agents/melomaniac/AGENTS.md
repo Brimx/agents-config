@@ -10,7 +10,7 @@
 
 ## Skills
 
-- Fuente única: `~/.agents/skills/` (16 skills). Instala con `npx skills add <repo> --skill <name> -a cline -g`, nunca en el directorio de un solo agente.
+- Fuente única para las skills compartidas: `~/.agents/skills/`. Consulta su contenido para conocer las instaladas. Instala con `npx skills add <repo> --skill <name> -a cline -g`, nunca en el directorio de un solo agente.
 - No uses hooks de skills ni telemetría; exporta `DO_NOT_TRACK=1` cuando ejecutes sus herramientas.
 - Se invocan por **fase del trabajo**, no por tema. Si dos aplican, gana la fase posterior: verificar > implementar > planificar. `project-memory` y `senior-flet-architect` aplican siempre que su dominio esté en juego.
 
@@ -32,6 +32,7 @@
 | UI/UX | `ui-ux-pro-max` | Dirección rápida sin red (estilos, paletas, guías UX) | Necesitas justificar con fuente |
 | Verificar | `code-review` | Antes de integrar un cambio no trivial | Cambio de una línea |
 | Verificar | `diagnosing-bugs` | Bug que no cae a la primera o regresión de rendimiento | Error evidente |
+| Verificar | `e2e-verify` | Tras editar `ui/` o flujos, antes de dar por verificado o commitear | Solo docs |
 | Registrar | `project-memory` | Cualquier decisión, hallazgo, pendiente o cierre de sesión | — aplica siempre |
 | Registrar | `writing-for-agents` | Editar este archivo o una skill | Documentación de producto |
 
@@ -41,19 +42,15 @@ Precedencia en UI cuando chocan: requisito del brief → accesibilidad → restr
 
 Antes de diseñar, rediseñar o revisar una pantalla: elige 2–3 ejes, consulta al menos dos fuentes, **mira** las referencias solo-JS con el navegador headless y deja ficha con cita. `senior-flet-architect` decide el cómo; `design-references`, el qué y el por qué.
 
-```bash
-~/.agents/skills/design-references/.venv/bin/python \
-  ~/.agents/skills/design-references/scripts/refshot.py <url> [--full] [--text] [--selector "<css>"]
-```
-
-- Cualquier agente con shell puede usarlo: rutas absolutas, sin `DISPLAY`, sin MCP, ejecuciones concurrentes seguras (~7 s por captura). Chromium ya instalado en `~/.cache/ms-playwright`.
+- Ejecuta `scripts/refshot.py` de `~/.agents/skills/design-references/` con un Python que tenga las dependencias de su `requirements.txt` y Chromium de Playwright instalado. Resuelve el intérprete y las rutas según el sistema operativo.
+- El script funciona sin `DISPLAY` ni MCP y admite ejecuciones concurrentes. Sus opciones incluyen `--full`, `--text` y `--selector`.
 - Devuelve la ruta del PNG (se lee como imagen); con `--text`, además el texto visible. Sale con código 2 si la URL da 4xx/5xx en vez de capturar una página de error.
 - Si el agente no puede interpretar imágenes, usar `--text`. Si el sandbox bloquea red o ejecución, caer a `firecrawl_scrape` con `formats: ["screenshot"]` y `objective` obligatorio.
 - No instalar más skills de dirección de arte: cinco capas con ruta declarada rinden más que diez solapadas.
 
 ## Memoria del proyecto en Obsidian
 
-- La memoria de Melomaniac vive en `~/Documentos/Obsidian Vault/Proyectos/Melomaniac/`.
+- La memoria de Melomaniac vive en `~/Documentos/Obsidian Vault/Proyectos/Melomaniac/` (en Windows con la partición Linux montada: `D:\@home\santi\Documentos\Obsidian Vault\Proyectos\Melomaniac\`).
 - Al iniciar una tarea, lee `Inicio.md` y `Pendientes/README.md`; abre notas de `Wiki/`, `Reutilizables/UI/`, `Reutilizables/` o `Herramientas/` según el tema. Busca solo dentro de la carpeta de Melomaniac; no consultes otros proyectos del vault.
 - Registra una nota por sesión significativa en `Sesiones/`, con fecha y hora local, objetivo, versión documentada del proyecto, entorno/herramientas relevantes, resultado, pendientes y enlaces a las notas temáticas actualizadas.
 - Guarda ideas, decisiones, bugs, conocimiento wiki, prácticas de UI y elementos reutilizables en su sección correspondiente; enlázalos desde la sesión en vez de duplicar contenido.
@@ -159,7 +156,7 @@ engine -> core (models, config); services.browser_session solo perezoso
 ## UI
 
 - `ui/shell/main_ui.py` — `PlaylistManagerUI`, rail flotante docked (`68/220 px`, Gestión/Biblioteca/Descargas/Config), vistas Lista/Doble/Preview. Biblioteca implementa sincronización y detalle de playlists más la fuente Local (`LOCAL_LIBRARY_LABEL`, carpetas con audio) en `ui/views/library_view.py`; Descargas (`ui/views/downloads_view.py`) implementa la cola `yt-dlp`. Config (`ui/views/config_view.py`) ajusta formato de descarga, portadas online, carpeta destino y caché de portadas; el wizard de credenciales sigue en `ui/setup/config_wizard.py` y se abre desde el engranaje del panel izquierdo.
-- `ui/player/player_bar.py` — reproductor global con una instancia única de `fta.Audio` registrada en `page.services` vía `_ensure_audio()`. Desde `flet-audio` 1.1.2 (#6133) el servicio se crea sin `src` al iniciar la barra y cada pista actualiza `src` + `update()` + `play(0)`. En Linux requiere `FLET_DESKTOP_FLAVOR=full` (en runtime y en `flet pack` vía `scripts/build_linux.py`): el flavor por defecto `light` omite `flet_audio`.
+- `ui/player/player_bar.py` — reproductor global con una instancia única de `fta.Audio` registrada en `page.services` vía `_ensure_audio()`. Desde `flet-audio` 1.1.2 (#6133) el servicio se crea sin `src` al iniciar la barra y cada pista actualiza `src` + `update()` + `play(0)`. En escritorio el audio usa `libmpv` (`services/mpv_audio_backend.py`), así que todos los paquetes llevan `FLET_DESKTOP_FLAVOR=light`; en Android usa Media3 y el flavor no aplica. Renderizador: Skia en Windows (RAM) y Linux (ventana en negro) con `FLET_NO_IMPELLER` en `app.py`; macOS y Android conservan Impeller.
 - `ui/components/song_row.py:ITEM_H=64`, skeletons con `animate_opacity/scale` 600ms. `_thumb_content_for(img_url, box=N)` es la única fuente de miniaturas (filas, tarjetas de Biblioteca, detalle); `box` debe ser el lado del contenedor que recorta.
 - `ui/setup/onboarding.py` — bienvenida de primera ejecución (`onboarding_done` en `settings_store`; se reabre desde Config). **Regla:** toda función visible nueva debe añadir o actualizar un paso en `ONBOARDING_STEPS`, única lista de pasos. Fondo en `ui/setup/onboarding_bg.py`; medidas en `ui/theme/tokens.py` (`ONBOARDING_*`).
 - `ui/theme/fonts.py` clasifica CJK > cirílico > latino: Stack Sans para latino, IBM Plex Sans para cirílico y Noto CJK cuando está disponible; IBM Plex Mono para datos técnicos.

@@ -17,7 +17,7 @@
 
 ## Memoria de proyectos (Obsidian)
 
-- La memoria vive en `~/Documentos/Obsidian Vault/Proyectos/<Proyecto>/`, donde `<Proyecto>` es el nombre del directorio raíz del repo.
+- La memoria vive en `~/Documentos/Obsidian Vault/Proyectos/<Proyecto>/` en Linux, y en `D:\@home\santi\Documentos\Obsidian Vault\Proyectos\<Proyecto>\` en Windows (partición Linux montada), donde `<Proyecto>` es el nombre del directorio raíz del repo.
 - Si esa carpeta existe, lee `Inicio.md` y `Pendientes/README.md` al empezar una tarea y abre las notas temáticas que correspondan. Si no existe, no la crees sin que el proyecto lo pida en su `AGENTS.md`.
 - Busca y registra solo en la carpeta del proyecto en el que trabajas; no consultes otros proyectos del vault.
 - El repo es la fuente de verdad. La memoria enlaza su documentación (`docs/`, `README.md`) y guarda lo que no cabe en el código: decisiones, pendientes, sesiones y conocimiento operativo.
